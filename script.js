@@ -2,7 +2,7 @@
 "use strict";
 
 // Вставьте адрес своей формы из Formcarry → Setup.
-const FORM_URL = "";
+const FORM_URL = "https://formcarry.com/s/4x2_YLzL_5h";
 const STORAGE_KEY = "task8-feedback-draft";
 
 function init() {
